@@ -1,6 +1,8 @@
 #### 🌵 Plan
 [DiaryRecord 기획안](https://github.com/baecheese/DiaryRecord/wiki/DiaryRecord-Plan)
 
+[DiaryRecord UI](https://github.com/baecheese/DiaryRecord/wiki/UI-%EC%8B%9C%EC%95%88)
+
 #### 💾 Note
 [Realm iCloud 연동](https://github.com/baecheese/DiaryRecord/wiki/Realm-iCloud-%EC%97%B0%EB%8F%99)
 
