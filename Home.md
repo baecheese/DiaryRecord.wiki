@@ -8,11 +8,10 @@ This project is being developed by baecheese.
 사이드 바를 통해 문서를 확인하세요.
 Check documents through the sidebar.
 
+-------
+
 ## 📌 Project Board
  - https://github.com/baecheese/DiaryRecord/projects/1
-
-## 📚 Project Wiki
- - https://github.com/baecheese/DiaryRecord/wiki
 
 ## 🐬 주요 기능
 ### 1. 감성 사진 일기
