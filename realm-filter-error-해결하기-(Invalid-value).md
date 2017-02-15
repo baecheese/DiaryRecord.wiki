@@ -38,10 +38,13 @@
     
 출처 - [Realm error: Invalid Value, expecting int and receiving](http://stackoverflow.com/questions/30724918/realm-error-invalid-value-expecting-int-and-receiving-0)
 
+ 
+ 
 내가 id를 애초에 Int type으로 설정해놓아서, 찾을 때에도 Int로서 찾아야 한다고 한다.
 
 realm 쿼리에 해당되는 ' ' 는 String을 뜻하는 것이니, ''을 빼면 되겠다.
 
+ 
 #### 수정한 메소드
 
     func getDiary(id:Int) {
