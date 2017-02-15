@@ -8,6 +8,9 @@ This project is being developed by baecheese.
 사이드 바를 통해 문서를 확인하세요.
 Check documents through the sidebar.
 
+
+![](https://scontent-hkg3-1.xx.fbcdn.net/v/t1.0-9/1491659_614514065321959_7152894604381335081_n.jpg?oh=1d960c6315784c52042a159844f7b050&oe=593FC90C)
+
 -------
 
 ## 📌 Project Board
