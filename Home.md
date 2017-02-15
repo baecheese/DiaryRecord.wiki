@@ -8,8 +8,6 @@ This project is being developed by baecheese.
 사이드 바를 통해 문서를 확인하세요.
 Check documents through the sidebar.
 
-![](https://raw.githubusercontent.com/baecheese/DiaryRecord/808c59c228e350c57f8b40ac39cda37f37003047/Plan/UI%20%EC%8B%9C%EC%95%88/UI%20%EC%8B%9C%EC%95%88.001.jpg)
-
 ## 📌 Project Board
  - https://github.com/baecheese/DiaryRecord/projects/1
 
