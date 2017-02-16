@@ -8,7 +8,7 @@
 
 [realm filter error 해결하기](https://github.com/baecheese/DiaryRecord/wiki/realm-filter-error-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-(Invalid-value))
 
-[change font](https://github.com/baecheese/DiaryRecord/wiki/How-i-can-change-custom-font-in-iOS-app%3F)
+[change font in iOS app](https://github.com/baecheese/DiaryRecord/wiki/How-i-can-change-custom-font-in-iOS-app%3F)
 
 #### 🗿 Libery
 [Library-Note](https://github.com/baecheese/DiaryRecord/wiki/Library-Note)
