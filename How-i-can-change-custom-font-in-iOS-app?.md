@@ -15,7 +15,7 @@
 ![](https://raw.githubusercontent.com/baecheese/DiaryRecord/7b7d7205ec541c93b8decd54c22c624df25d9edd/Plan/note/font%20setting%20screen%20image/3.png)
 
 ### 3. 프로젝트 Targets - Build Phases - Copy Bundle Resources에서 + 버튼으로 원하는 폰트를 추가해준다.
-![](https://raw.githubusercontent.com/baecheese/DiaryRecord/7b7d7205ec541c93b8decd54c22c624df25d9edd/Plan/note/font%20setting%20screen%20image/4.png)
+![](https://raw.githubusercontent.com/baecheese/DiaryRecord/ReadPage/Plan/note/font%20setting%20screen%20image/4.png)
 
 이렇게 해야 앱을 설치하였을 때, 폰트도 같이 설치될 것이다.
 
