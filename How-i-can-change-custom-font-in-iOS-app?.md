@@ -23,7 +23,7 @@
 
     contentTextView.font = UIFont(name: "NanumMyeongjo", size: 30)
 
-swift에서는 다음과 같은 코드로 설정 할 수 있다.
+swift에서는 다음과 같은 코드로 설정 할 수 있다. name 안에 폰트의 이름을 " " 로 감싸 적어준다.
 
 * test screen
 
