@@ -26,6 +26,7 @@
 swift에서는 다음과 같은 코드로 설정 할 수 있다.
 
 * test screen
+
 ![](https://raw.githubusercontent.com/baecheese/DiaryRecord/5ce4633f0c8188902e803b20da71ced56b938596/Plan/note/font%20setting%20screen%20image/5.png)
 
 UI는 극혐이지만, 테스트 중이니 조용히 무시한다. 폰트는 나눔 명조로 잘 설정 되었다.
