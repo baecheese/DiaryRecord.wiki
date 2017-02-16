@@ -11,7 +11,7 @@
 
 이렇게 옮겼다.
 
-### 2. info.plist - Fonts provided by application을 추가 - Fonts provided by application에서 String 항목으로 아까 옮긴 폰트 파일 이름 + 확장자를 추가한다.
+### 2. info.plist - Fonts provided by application을 추가 - Fonts provided by application에서 String 항목으로 아까 옮긴 폰트 파일 이름(확장자 포함)을 추가한다.
 ![](https://raw.githubusercontent.com/baecheese/DiaryRecord/7b7d7205ec541c93b8decd54c22c624df25d9edd/Plan/note/font%20setting%20screen%20image/3.png)
 
 ### 3. 프로젝트 Targets - Build Phases - Copy Bundle Resources에서 + 버튼으로 원하는 폰트를 추가해준다.
