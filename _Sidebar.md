@@ -4,6 +4,9 @@
 [DiaryRecord UI](https://github.com/baecheese/DiaryRecord/wiki/UI-%EC%8B%9C%EC%95%88)
 
 #### 💾 Note
+
+[일정 날짜의 시작 종료 timestamp 구하기](https://github.com/baecheese/DiaryRecord/wiki/%EC%9D%BC%EC%A0%95-%EB%82%A0%EC%A7%9C%EC%9D%98-%EC%8B%9C%EC%9E%91-%EC%A2%85%EB%A3%8C-timestamp-%EA%B5%AC%ED%95%98%EA%B8%B0)
+
 [Realm iCloud 연동](https://github.com/baecheese/DiaryRecord/wiki/Realm-iCloud-%EC%97%B0%EB%8F%99)
 
 [realm filter error 해결하기](https://github.com/baecheese/DiaryRecord/wiki/realm-filter-error-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-(Invalid-value))
