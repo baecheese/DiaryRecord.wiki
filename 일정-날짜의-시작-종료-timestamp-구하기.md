@@ -2,7 +2,7 @@
 
 아래는 이를 위해 만든 기본 기능이다. 이 메소드를 통해 timestamp의 어디부터 어디까지가 하루인지 알 수 있다.
 
-### 해당 날짜의 시작 Timestamp 값 구하기
+### 🐬 해당 날짜의 시작 Timestamp 값 구하기
 
     func dayStartTimeInterval() -> TimeInterval {
         let dateFormatter = DateFormatter()
@@ -26,7 +26,7 @@
 4. 생성된 date를 `.timeIntervalSince1970`를 통해 timestamp로 변경
 
 
-### 해당 날짜의 종료 Timestamp 값 구하기
+### 🐬 해당 날짜의 종료 Timestamp 값 구하기
 
     func dayEndTimeInterval() -> TimeInterval {
         let tomorrow = self.plusDay(dayAmount: 1)
