@@ -5,14 +5,14 @@
 ### 🐬 해당 날짜의 시작 Timestamp 값 구하기
 
 ```swift
-    func dayStartTimeInterval() -> TimeInterval {
-        let dateFormatter = DateFormatter()
-        dateFormatter.dateFormat = "yyyy:MM:dd"
-        dateFormatter.locale = NSLocale.current
-        let dateString = dateFormatter.string(from: Date(timeIntervalSince1970: self))
-        let dayStartDate = dateFormatter.date(from: dateString)
-        return (dayStartDate?.timeIntervalSince1970)!
-    }
+func dayStartTimeInterval() -> TimeInterval {
+  let dateFormatter = DateFormatter()
+  dateFormatter.dateFormat = "yyyy:MM:dd"
+  dateFormatter.locale = NSLocale.current
+  let dateString = dateFormatter.string(from: Date(timeIntervalSince1970: self))
+  let dayStartDate = dateFormatter.date(from: dateString)
+  return (dayStartDate?.timeIntervalSince1970)!
+}
 
 ```
 
@@ -31,15 +31,15 @@
 ### 🐬 해당 날짜의 종료 Timestamp 값 구하기
 
 ```swift
-    func dayEndTimeInterval() -> TimeInterval {
-        let tomorrow = self.plusDay(dayAmount: 1)
-        return tomorrow.dayStartTimeInterval().minusSecond(secondAmount: 1)
-    }
+func dayEndTimeInterval() -> TimeInterval {
+  let tomorrow = self.plusDay(dayAmount: 1)
+  return tomorrow.dayStartTimeInterval().minusSecond(secondAmount: 1)
+}
 
-    func plusDay(dayAmount:Int) -> TimeInterval {
-        let plusSecondsAmount = (TimeInterval)((60 * 60 * 24) * dayAmount)
-        return self + plusSecondsAmount
-    }
+func plusDay(dayAmount:Int) -> TimeInterval {
+  let plusSecondsAmount = (TimeInterval)((60 * 60 * 24) * dayAmount)
+  return self + plusSecondsAmount
+}
 ```
 
 1. 원하는 날짜만큼 더해줄 plusDay를 만든다.
