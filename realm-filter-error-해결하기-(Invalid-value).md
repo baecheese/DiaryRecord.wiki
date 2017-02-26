@@ -4,29 +4,31 @@
 
 #### Date 형태
 
-    class Diary: Object {
+``` swift
+class Diary: Object {
+  dynamic var id = 0
+  dynamic var timeStamp:TimeInterval = 0.0
+  dynamic var content = ""
     
-    dynamic var id = 0
-    dynamic var timeStamp:TimeInterval = 0.0
-    dynamic var content = ""
+  override class func primaryKey() -> String? {
+    return "id"
+  }
     
-    override class func primaryKey() -> String? {
-        return "id"
-    }
-    
-    }
-
+}
+```
 
 #### 찾는 메소드
 
-    func getDiary(id:Int) {
-        var seletedDiary = realm.objects(Diary.self).filter("id = '\(id)'")
-        log.info(message: "\(seletedDiary)")
-    }
-
+``` swift
+func getDiary(id:Int) {
+  var seletedDiary = realm.objects(Diary.self).filter("id = '\(id)'")
+  log.info(message: "\(seletedDiary)")
+}
+```
 
 #### 에러 메세지
-    *** Terminating app due to uncaught exception 'Invalid value', reason: 'Expected object of type int for property 'id' on object of type 'Diary', but received: 1'
+    Terminating app due to uncaught exception 'Invalid value',
+    reason: 'Expected object of type int for property 'id' on object of type 'Diary', but received: 1'
 
 
 공식 사이트에 나와있는데로 쿼리를 썼는데 에러가 나서 당황했지만,
@@ -39,7 +41,6 @@
 출처 - [Realm error: Invalid Value, expecting int and receiving](http://stackoverflow.com/questions/30724918/realm-error-invalid-value-expecting-int-and-receiving-0)
 
  
- 
 내가 id를 애초에 Int type으로 설정해놓아서, 찾을 때에도 Int로서 찾아야 한다고 한다.
 
 realm 쿼리에 해당되는 ' ' 는 String을 뜻하는 것이니, ''을 빼면 되겠다.
@@ -47,10 +48,11 @@ realm 쿼리에 해당되는 ' ' 는 String을 뜻하는 것이니, ''을 빼면
  
 #### 수정한 메소드
 
-    func getDiary(id:Int) {
-        var seletedDiary = realm.objects(Diary.self).filter("id = \(id)")
-        log.info(message: "\(seletedDiary)")
-    }
-
+``` swift
+func getDiary(id:Int) {
+  var seletedDiary = realm.objects(Diary.self).filter("id = \(id)")
+  log.info(message: "\(seletedDiary)")
+}
+```
 
 위와 같이 수정해서 사용해보니 정상 작동 되었다.
