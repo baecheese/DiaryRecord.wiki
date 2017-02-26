@@ -9,9 +9,9 @@
 
 [Realm iCloud 연동](https://github.com/baecheese/DiaryRecord/wiki/Realm-iCloud-%EC%97%B0%EB%8F%99)
 
-[마지막 남은 데이터 deleteRows error](https://github.com/baecheese/DiaryRecord/wiki/An-NSInternalInconsistencyException-occurred-when-tableview-have-only-one-section-and-cell-and-try-deleteRows.)
+[마지막 데이터 deleteRows error 해결](https://github.com/baecheese/DiaryRecord/wiki/An-NSInternalInconsistencyException-occurred-when-tableview-have-only-one-section-and-cell-and-try-deleteRows.)
 
-[realm filter error 해결하기](https://github.com/baecheese/DiaryRecord/wiki/realm-filter-error-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-(Invalid-value))
+[realm filter type error 해결](https://github.com/baecheese/DiaryRecord/wiki/realm-filter-error-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-(Invalid-value))
 
 [change font in iOS app](https://github.com/baecheese/DiaryRecord/wiki/How-i-can-change-custom-font-in-iOS-app%3F)
 
