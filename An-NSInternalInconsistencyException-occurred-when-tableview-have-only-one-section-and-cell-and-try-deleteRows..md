@@ -1,5 +1,6 @@
-An NSInternalInconsistencyException occurred when tableview have only one section and cell and try deleteRows.
 TableView에서 데이터가 마지막 1개 일 때, deleteRows 하면 NSInternalInconsistencyException이 난다.
+
+### 🍔 해당 코드
 
 ``` swift
 override func tableView(_ tableView: UITableView, commit editingStyle: UITableViewCellEditingStyle, forRowAt indexPath: IndexPath) {
@@ -19,12 +20,12 @@ override func tableView(_ tableView: UITableView, commit editingStyle: UITableVi
 
 ```
 
-### error가 나는 부분
+### 🍔 error가 나는 부분
 ``` swift
 self.tableView.deleteRows(at: [indexPath], with: .automatic)
 ```
 
-### error massage
+### 🍔 error massage
 
     Terminating app due to uncaught exception 'NSInternalInconsistencyException'
     reason: 'UITableView internal bug: unable to generate a new section map
@@ -34,7 +35,7 @@ self.tableView.deleteRows(at: [indexPath], with: .automatic)
 tableview가 section을 생성한 상태에서 하나 남은 row를 지우면 error가 발생하는 듯 하다.
 검색해본 방법 [stackoverflow](http://stackoverflow.com/questions/27757170/error-when-deleting-item-from-tableview-in-swift) 은 core data에 대한 것만 있어서.. 나한텐 해당이 안되고.. 다른 방법으로 해결했다.
 
-### 🐥 *마지막 데이터* 일 때에는 셀을 지우지 않고, 해당 데이터를 realm에서 지운 후, 비어있는 realm 데이터로 tableview reload를 하는 것이다. (데이터가 하나도 없는 App 처음 상태와 동일해지는 것)
+### 🐥 **마지막 데이터** 일 때에는 셀을 지우지 않고, 해당 데이터를 realm에서 지운 후, 비어있는 realm 데이터로 tableview reload를 하는 것이다. (데이터가 하나도 없는 App 처음 상태와 동일해지는 것)
 
 ``` swift
 
