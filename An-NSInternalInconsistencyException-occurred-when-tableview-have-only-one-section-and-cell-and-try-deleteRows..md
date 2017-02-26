@@ -37,7 +37,7 @@ tableview가 section을 생성한 상태에서 하나 남은 row를 지우면 er
 
 #### 🐥 *마지막 데이터* 일 때에는 셀을 지우지 않고, 해당 데이터를 realm에서 지운 후, 비어있는 realm 데이터로 tableview reload를 하는 것이다. (데이터가 하나도 없는 App 처음 상태와 동일해지는 것)
 
-### 🐬 해결한 code
+### 🐬 fix code
 
 ``` swift
 
