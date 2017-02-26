@@ -28,7 +28,8 @@ func getDiary(id:Int) {
 
 #### 에러 메세지
     Terminating app due to uncaught exception 'Invalid value',
-    reason: 'Expected object of type int for property 'id' on object of type 'Diary', but received: 1'
+    reason: 'Expected object of type int for property 'id'
+    on object of type 'Diary', but received: 1'
 
 
 공식 사이트에 나와있는데로 쿼리를 썼는데 에러가 나서 당황했지만,
