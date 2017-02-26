@@ -61,12 +61,12 @@ override func tableView(_ tableView: UITableView, commit editingStyle: UITableVi
     }
 }
     
-    func isLastDairy(diarys : [String : Array<Diary>]) -> Bool {
-        if 1 < diarys.count {
-            return false
-        }
-        return true
-    }
+func isLastDairy(diarys : [String : Array<Diary>]) -> Bool {
+  if 1 < diarys.count {
+    return false
+  }
+  return true
+}
 
 ```
 
