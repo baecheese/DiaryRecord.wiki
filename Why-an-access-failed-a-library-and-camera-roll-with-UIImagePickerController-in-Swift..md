@@ -1,3 +1,5 @@
+## Check an access privacy data in Info.plist
+
 ![](https://github.com/baecheese/DiaryRecord/blob/master/Plan/note/Photo%20Library%20Usage%20Description/error.png?raw=true)
 
 아무리 코드를 보아도 틀린 것이 없는데,
