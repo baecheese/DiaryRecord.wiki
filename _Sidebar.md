@@ -9,6 +9,8 @@
 
 [Realm iCloud 연동](https://github.com/baecheese/DiaryRecord/wiki/Realm-iCloud-%EC%97%B0%EB%8F%99)
 
+[라이브러리와 카메라롤 접근 에러 해결 - UIImagePickerController](https://github.com/baecheese/DiaryRecord/wiki/Why-an-access-failed-a-library-and-camera-roll-with-UIImagePickerController-in-Swift.)
+
 [마지막 데이터 deleteRows error 해결](https://github.com/baecheese/DiaryRecord/wiki/An-NSInternalInconsistencyException-occurred-when-tableview-have-only-one-section-and-cell-and-try-deleteRows.)
 
 [realm filter type error 해결](https://github.com/baecheese/DiaryRecord/wiki/realm-filter-error-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-(Invalid-value))
