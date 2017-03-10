@@ -17,12 +17,12 @@
 ## 🐬 해결방법
 ### - Check the setting an access privacy data in Info.plist
 
-![](https://github.com/baecheese/DiaryRecord/blob/master/Plan/note/Photo%20Library%20Usage%20Description/setting.png?raw=true)
+![](https://github.com/baecheese/DiaryRecord/blob/writePage/imageBox/Plan/note/Photo%20Library%20Usage%20Description/setting.png?raw=true)
 
 
 1. plist에 가서 information property list에서
 2. **Privacy - Camera Usage Description** 와 **Privacy - Photo Library Usage Description**를 추가한다.
 
-![](https://github.com/baecheese/DiaryRecord/blob/writePage/imageBox/Plan/note/Photo%20Library%20Usage%20Description/setting.png?raw=true)
+![](https://github.com/baecheese/DiaryRecord/blob/writePage/imageBox/Plan/note/Photo%20Library%20Usage%20Description/use.png)
 
 넘나 간단하게 삽질 해결~~ 꺄............(자괴감)
