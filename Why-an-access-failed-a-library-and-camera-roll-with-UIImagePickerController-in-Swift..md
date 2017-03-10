@@ -1,4 +1,4 @@
-## Check an access privacy data in Info.plist
+## 🐥 Check an access privacy data in Info.plist
 
 ![](https://github.com/baecheese/DiaryRecord/blob/master/Plan/note/Photo%20Library%20Usage%20Description/error.png?raw=true)
 
