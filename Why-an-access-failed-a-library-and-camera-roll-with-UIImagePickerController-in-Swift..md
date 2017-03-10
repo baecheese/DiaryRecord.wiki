@@ -23,6 +23,6 @@
 1. plist에 가서 information property list에서
 2. **Privacy - Camera Usage Description** 와 **Privacy - Photo Library Usage Description**를 추가한다.
 
-![](https://raw.githubusercontent.com/baecheese/DiaryRecord/8078ba850baad6dab1b9acf77daf812a047ab758/Plan/note/Photo%20Library%20Usage%20Description/use.png)
+![](https://github.com/baecheese/DiaryRecord/blob/writePage/imageBox/Plan/note/Photo%20Library%20Usage%20Description/setting.png?raw=true)
 
 넘나 간단하게 삽질 해결~~ 꺄............(자괴감)
