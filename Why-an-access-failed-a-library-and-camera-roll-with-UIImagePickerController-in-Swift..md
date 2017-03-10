@@ -1,4 +1,4 @@
-## 🐥 Check the setting an access privacy data in Info.plist
+# 🐥 Check the setting an access privacy data in Info.plist
 
 ![](https://github.com/baecheese/DiaryRecord/blob/master/Plan/note/Photo%20Library%20Usage%20Description/error.png?raw=true)
 
@@ -14,7 +14,8 @@
 
 왜 난 이걸 체크하지 않았지.......(브들브들)
 
-### 해결방법
+## 🐬 해결방법
+### - Check the setting an access privacy data in Info.plist
 
 ![](https://github.com/baecheese/DiaryRecord/blob/master/Plan/note/Photo%20Library%20Usage%20Description/setting.png?raw=true)
 
