@@ -154,6 +154,8 @@ private func getDirectoryPath() -> String {
 
 ```
 
+----
+
 
 * 참고
  - https://iosdevcenters.blogspot.com/2016/04/save-and-get-image-from-document.html
