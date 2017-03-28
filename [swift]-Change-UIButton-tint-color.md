@@ -36,10 +36,9 @@ func makeNavigationItem()  {
   let backBtn = UIButton(frame: CGRect(x: 0, y: 0, width: 20, height: 20))
   let back = UIImage(named: "back")?.withRenderingMode(.alwaysTemplate) //🌟
   backBtn.setImage(back, for: .normal)
-  backBtn.tintColor = colorManager.tint
+  backBtn.tintColor = .white
   backBtn.addTarget(self, action: #selector(WriteViewController.back), for: .touchUpInside)
-  let item2 = UIBarButtonItem(customView: backBtn)
-  item2.tintColor = colorManager.tint      
+  let item2 = UIBarButtonItem(customView: backBtn)       
   navigationItem.leftBarButtonItem = item2
 }
 
