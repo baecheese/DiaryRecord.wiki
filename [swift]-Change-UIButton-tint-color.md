@@ -1,4 +1,4 @@
-## 문제상황
+## 📌 문제상황
 - 네비게이션 아이템 안에 customview로 이미지 버튼을 넣었는데, tintcolor가 설정이 안되었다.
 
 1. 첫 번째 착각
@@ -7,9 +7,9 @@ navigation item 안에 넣은 UIButton의 tint color를 설정해야하는 것�
 
 2. 두 번째 착각
 button의 tint color설정을 해도 안되어서 찾아보니,
-renderingMode를 .alwaysTemplate 로 설정해줘야 한다.
+renderingMode를 **.alwaysTemplate** 로 설정해줘야 한다.
 
-### UIImageRenderingMode
+### 📌 UIImageRenderingMode
 
 ``` swift
 @available(iOS 7.0, *)
