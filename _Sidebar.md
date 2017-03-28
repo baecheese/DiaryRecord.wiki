@@ -17,6 +17,8 @@
 
 [change font in iOS app](https://github.com/baecheese/DiaryRecord/wiki/How-i-can-change-custom-font-in-iOS-app%3F)
 
+[Change UIButton image tint color](https://github.com/baecheese/DiaryRecord/wiki/%5Bswift%5D-Change-UIButton-image-tint-color)
+
 [Swift Documentation Quick Guide](https://github.com/baecheese/DiaryRecord/wiki/Swift-Documentation-Quick-Guide)
 
 [idea memo](https://github.com/baecheese/DiaryRecord/wiki/idea)
