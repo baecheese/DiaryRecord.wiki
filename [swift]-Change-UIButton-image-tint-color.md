@@ -7,7 +7,7 @@ navigation item 안에 넣은 UIButton의 tint color를 설정해야하는 것�
 
 2. 두 번째 착각
 button의 tint color설정을 해도 안되어서 찾아보니,
-renderingMode를 **.alwaysTemplate** 로 설정해줘야 한다.
+button의 image tint color를 바꾸기 위해서는, UIImageRenderingMode를 **.alwaysTemplate** 로 설정해줘야 한다.
 
 ### 📌 UIImageRenderingMode
 
