@@ -56,7 +56,7 @@ class SpecialDayRepository: NSObject {
 ``` swift
 class WedgetManager: NSObject {
   
-  let specialDayRepository = SpecialDayRepository.sharedInstance // 🕷
+  let specialDayRepository = SpecialDayRepository.sharedInstance // ✨
     
   private override init() {
      super.init()
