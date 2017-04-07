@@ -5,6 +5,8 @@
 
 #### 💾 Note
 
+[Circular-reference](https://github.com/baecheese/DiaryRecord/wiki/%5Bswift%5D-Circular-reference)
+
 [일정 날짜의 시작 종료 timestamp 구하기](https://github.com/baecheese/DiaryRecord/wiki/%EC%9D%BC%EC%A0%95-%EB%82%A0%EC%A7%9C%EC%9D%98-%EC%8B%9C%EC%9E%91-%EC%A2%85%EB%A3%8C-timestamp-%EA%B5%AC%ED%95%98%EA%B8%B0)
 
 [Realm iCloud 연동](https://github.com/baecheese/DiaryRecord/wiki/Realm-iCloud-%EC%97%B0%EB%8F%99)
