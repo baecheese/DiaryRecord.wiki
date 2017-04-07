@@ -32,7 +32,7 @@ class WedgetManager: NSObject {
   static let sharedInstance: WedgetManager = WedgetManager()
 ```
 
-- 위 코드를 보면 SpecialDayRepository에서 WedgetManager 싱글톤 객체를 만들고, 반대로 WedgetManager에서 SpecialDayRepository 싱글톤 객체를 만든다. 순환참조로 인한 메모리 누수가 일어나는 것.
+- 🕷 위 코드를 보면 SpecialDayRepository에서 WedgetManager 싱글톤 객체를 만들고, 반대로 WedgetManager에서 SpecialDayRepository 싱글톤 객체를 만든다. 순환참조로 인한 메모리 누수가 일어나는 것. 🕷
 
 ### 📌 해결
 - 순환 참조가 일어나지 않는 구조로 바꾸었다. 한쪽을 삭제.
