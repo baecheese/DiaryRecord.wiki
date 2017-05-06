@@ -1,6 +1,6 @@
 # 🐬 New Theme Color Patten
 
-(작성중)
+### [PDF](https://drive.google.com/open?id=0B9cd-gvbvyQJV2NISzU4dzgwQm8)
 
 ----------------------------
 
