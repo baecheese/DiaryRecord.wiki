@@ -1,9 +1,7 @@
 #### 🌵 Plan
 [DiaryRecord 기획안](https://github.com/baecheese/DiaryRecord/wiki/DiaryRecord-Plan)
 
-[DiaryRecord UI](https://github.com/baecheese/DiaryRecord/wiki/UI-%EC%8B%9C%EC%95%88)
-
-[DiaryRecord Theme Color Patten](https://github.com/baecheese/DiaryRecord/wiki/Theme-Color-Patten)
+[DiaryRecord UI & Theme Color Patten](https://github.com/baecheese/DiaryRecord/wiki/Theme-Color-Patten)
 
 #### 💾 Note
 
