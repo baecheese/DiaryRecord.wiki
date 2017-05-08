@@ -7,6 +7,8 @@
 
 #### 💾 Note
 
+[open app in widget]
+
 [Circular-reference](https://github.com/baecheese/DiaryRecord/wiki/%5Bswift%5D-Circular-reference)
 
 [일정 날짜의 시작 종료 timestamp 구하기](https://github.com/baecheese/DiaryRecord/wiki/%EC%9D%BC%EC%A0%95-%EB%82%A0%EC%A7%9C%EC%9D%98-%EC%8B%9C%EC%9E%91-%EC%A2%85%EB%A3%8C-timestamp-%EA%B5%AC%ED%95%98%EA%B8%B0)
@@ -27,5 +29,9 @@
 
 [idea memo](https://github.com/baecheese/DiaryRecord/wiki/idea)
 
+
 #### 🗿 Libery
 [Library-Note](https://github.com/baecheese/DiaryRecord/wiki/Library-Note)
+
+#### 🐍 etc
+[오타인데 못고치고 있는 거](https://github.com/baecheese/DiaryRecord/wiki/%EC%98%A4%ED%83%80%EC%9D%B8%EB%8D%B0-%EB%AA%BB%EA%B3%A0%EC%B9%98%EA%B3%A0-%EC%9E%88%EB%8A%94-%EC%82%AC%ED%95%AD)
