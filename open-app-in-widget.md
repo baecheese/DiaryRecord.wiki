@@ -12,4 +12,4 @@
 
 ![](https://raw.githubusercontent.com/baecheese/DiaryRecord/d9741899afa8f495869c30fef918db61bd565397/Plan/note/open%20app%20in%20widget/set%20app%20url.png)
 
-끝~ 
+### 3. End~~ 
