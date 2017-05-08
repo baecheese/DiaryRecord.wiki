@@ -7,5 +7,6 @@
 
 ----------------------------
 
-### [3차 patten 시안](https://drive.google.com/file/d/0B9cd-gvbvyQJZ0FiM0I2S1ZxeTA/view?usp=sharing)
-* 3차 이상일 수도 있으나 나머진 파일 저장을 덮어쓰기 반복. 기록 없음
+## 기획 수정 후, 첫 UI 시안
+
+![2017. 2. 16](https://raw.githubusercontent.com/baecheese/DiaryRecord/808c59c228e350c57f8b40ac39cda37f37003047/Plan/UI%20%EC%8B%9C%EC%95%88/UI%20%EC%8B%9C%EC%95%88.001.jpg)
