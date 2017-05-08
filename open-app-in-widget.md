@@ -8,6 +8,9 @@
 }
 ```
 
+* If you do not know the UIGestureRecognizer, See this link.
+[UIGestureRecognizer Tutorial](https://www.raywenderlich.com/76020/using-uigesturerecognizer-with-swift-tutorial)
+
 ### 2. set app url
 
 ![](https://raw.githubusercontent.com/baecheese/DiaryRecord/d9741899afa8f495869c30fef918db61bd565397/Plan/note/open%20app%20in%20widget/set%20app%20url.png)
