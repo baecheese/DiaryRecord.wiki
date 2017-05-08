@@ -7,7 +7,7 @@
 
 #### 💾 Note
 
-[open app in widget]
+[open app in widget](https://github.com/baecheese/DiaryRecord/wiki/open-app-in-widget)
 
 [Circular-reference](https://github.com/baecheese/DiaryRecord/wiki/%5Bswift%5D-Circular-reference)
 
