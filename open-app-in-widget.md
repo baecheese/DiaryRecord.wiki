@@ -9,7 +9,7 @@
 ```
 
 * If you do not know the UIGestureRecognizer, See this link.
-[UIGestureRecognizer Tutorial](https://www.raywenderlich.com/76020/using-uigesturerecognizer-with-swift-tutorial)
+    * [UIGestureRecognizer Tutorial](https://www.raywenderlich.com/76020/using-uigesturerecognizer-with-swift-tutorial)
 
 ### 2. set app url
 
