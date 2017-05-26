@@ -32,4 +32,3 @@
 [Library-Note](https://github.com/baecheese/DiaryRecord/wiki/Library-Note)
 
 #### 🐍 etc
-[오타인데 못고치고 있는 거](https://github.com/baecheese/DiaryRecord/wiki/%EC%98%A4%ED%83%80%EC%9D%B8%EB%8D%B0-%EB%AA%BB%EA%B3%A0%EC%B9%98%EA%B3%A0-%EC%9E%88%EB%8A%94-%EC%82%AC%ED%95%AD)
